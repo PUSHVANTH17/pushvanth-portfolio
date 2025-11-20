@@ -1,0 +1,4 @@
+incident_id,created_at,priority,status,system,owner,time_to_resolve,sla_breached
+1,2025-10-01T08:12:00Z,1,Open,Payments,alice,120,true
+2,2025-10-01T09:05:00Z,2,Resolved,Auth,bob,45,false
+3,2025-10-02T14:33:00Z,1,Escalated,Payments,charlie,300,true

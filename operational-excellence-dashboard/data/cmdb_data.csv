@@ -1,0 +1,4 @@
+system_name,owner,last_updated,ci_type
+Payments,,2024-02-01,application
+Auth,security_team,2025-07-15,service
+Notifications,ops_team,2024-01-20,application
